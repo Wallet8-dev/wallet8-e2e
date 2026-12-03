@@ -1,5 +1,7 @@
 # Wallet8 E2E
 
+**Website: [wallet8.dev](https://wallet8.dev/)** - the protocol reference, the credential formats, and the wallet SDK documentation.
+
 The wallet8 vertical's end-to-end harness (the sentin8-e2e pattern):
 Playwright against the browser UI, every setup step through the UI/BFF
 proxy - no direct DB or backend access.
