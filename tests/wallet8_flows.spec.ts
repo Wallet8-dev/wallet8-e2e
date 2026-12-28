@@ -4,12 +4,12 @@
 
 // tests/wallet8_flows.spec.ts
 //
-// The wallet8 happy-path flows (WALLET8-1's acceptance + the §11.8
+// The wallet8 happy-path flows (its acceptance + the §11.8
 // harness design): the browser drives ONLY the wallet app - the
 // issuance round, the presentation round, the vault rendering.
 // The rig's counterparty surfaces (the issuer's offer URL, the
 // verifier's request_uri) arrive via the environment (the
-// WALLET8-2 rig cells mint them; the local dev form runs against
+// rig cells mint them; the local dev form runs against
 // the static fixture URIs).
 //
 // The Flutter-web UI drives via the semantics tree (the platform's
